@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>task2</title>
+</head>
+<body>
+    <ul id = 'list'></ul>
+    <button id = 'button'>Click</button>
+    <script>
+        const name = ['Sanjana', 'Lena', 'Sneha', 'Ilfa', 'Goutham', 'Jishnu', 'Sharath', 'Alvin'];
+        const listContainer = document.getElementById('list');
+        for(let i = 0; i < name.length; i++){
+            const listItem = document.createElement('li');
+            listItem.textContent = name[i];
+            listContainer.appendChild(listItem);
+        }
+        const button = document.getElementById('button');
+        button.addEventListener('click', function(){
+            alert('You clicked the button!');
+        });
+    </script>
+</body>
+</html>
