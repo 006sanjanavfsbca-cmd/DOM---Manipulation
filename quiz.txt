@@ -1,0 +1,14 @@
+1. Which symbol creates an array — [ ] or { }?
+Ans:- []
+
+2. What index number does the first item in an array have?
+Ans:- 0
+
+3. How do you read a property from an object using dot notation?
+Ans:- objectName.propertyName ...example =  student.name
+
+4. which loop keyword lets you write for(let x of list)?
+Ans:- for loop lets to write for(let x of list)
+
+5. Which method adds an event listener to a button?
+Ans:- addEventListener()
