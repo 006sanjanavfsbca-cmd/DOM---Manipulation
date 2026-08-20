@@ -12,9 +12,9 @@
         const name = ['Sanjana', 'Lena', 'Sneha', 'Ilfa', 'Goutham', 'Jishnu', 'Sharath', 'Alvin'];
         const listContainer = document.getElementById('list');
         for(let i = 0; i < name.length; i++){
-            const listItem = document.createElement('li');
-            listItem.textContent = name[i];
-            listContainer.appendChild(listItem);
+            const listName = document.createElement('li');
+            listName.textContent = name[i];
+            listContainer.appendChild(listName);
         }
         const button = document.getElementById('button');
         button.addEventListener('click', function(){
